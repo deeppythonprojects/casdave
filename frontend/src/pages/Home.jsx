@@ -73,7 +73,7 @@ const Home = () => {
   return (
     <>
       <SEO 
-        title="CAS Dave & Associates | CA Stuti Bhatt, CA Sarang Dave | Chartered Accountants in Ahmedabad | CA S Dave & Associates | CA Stuti Rajiv Bhatt"
+        title="Dave & Associates Chartered Accountants | CA Firm Ahmedabad"
         description="Dave & Associates is a Chartered Accountancy firm in Ahmedabad associated with CA Stuti Bhatt and CA Sarang Dave, offering taxation, GST, audit, accounting, project finance, virtual CFO and advisory services."
         keywords="CAS Dave and Associates, CA Stuti Bhatt, CA Sarang Dave, Chartered Accountants in Ahmedabad, CA firm in Ahmedabad, CA services in Ahmedabad, tax consultant Ahmedabad, GST consultant Ahmedabad, audit firm Ahmedabad"
         schemaMarkup={schemaMarkup}
